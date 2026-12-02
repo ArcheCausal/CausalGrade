@@ -95,10 +95,10 @@ If you use CausalGrade in your research, please cite the current manuscript.
 
 ```bibtex
 @unpublished{zhong2026causalgrade,
-  title  = {{CausalGrade}: Evidence-Guided Causal Graph Scoring with {Jev}},
-  author = {Jiangming Zhong and Qiaoxi Cai and Wanyi Chen and Jiale Li and
+  title   = {{CausalGrade}: Evidence-Guided Causal Graph Scoring with Jev},
+  author  = {Jiangming Zhong and Qiaoxi Cai and Wanyi Chen and Jiale Li and
             Borui Li and Jiawei Zhu and Guanting Wu},
-  year   = {2026},
-  note   = {Manuscript}
+  journal = {arXiv preprint arXiv:2610.40692},
+  year    = {2026},
 }
 ```
