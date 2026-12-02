@@ -78,3 +78,27 @@ Q = judge_edges(data, checkpoint="cdfm-checkpoint")
 scores = score_candidates(candidates, Q)
 print(np.argsort(-scores, kind="stable"))  # candidate indices, highest score first
 ```
+
+## Links
+
+- [CausalGrade preprint (arXiv v1)](https://arxiv.org/abs/2610.40692v1)
+- [Upstream CDFM checkpoint (Hugging Face)](https://huggingface.co/DMIRLAB/CDFM)
+- [CausalGrade GitHub repository](https://github.com/kongming611/CausalGrade)
+
+## License
+
+CausalGrade is licensed under the [Apache License 2.0](LICENSE).
+
+## Citation
+
+If you use CausalGrade in your research, please cite the current manuscript.
+
+```bibtex
+@unpublished{zhong2026causalgrade,
+  title  = {{CausalGrade}: Evidence-Guided Causal Graph Scoring with {Jev}},
+  author = {Jiangming Zhong and Qiaoxi Cai and Wanyi Chen and Jiale Li and
+            Borui Li and Jiawei Zhu and Guanting Wu},
+  year   = {2026},
+  note   = {Manuscript}
+}
+```
