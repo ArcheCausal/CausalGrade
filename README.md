@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://arxiv.org/abs/2610.40692"><img src="https://img.shields.io/badge/arXiv-2610.40692-b31b1b" alt="arXiv 2610.40692"></a>
+  <a href="https://arxiv.org/abs/2610.40692v2"><img src="https://img.shields.io/badge/arXiv-2610.40692-b31b1b" alt="arXiv 2610.40692v2"></a>
   <a href="https://github.com/kongming611/CausalGrade"><img src="https://img.shields.io/badge/GitHub-CausalGrade-181717?logo=github" alt="GitHub repository"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-blue" alt="Apache 2.0 license"></a>
   <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&amp;logoColor=white" alt="Python 3.11 or later"></a>
